@@ -1,0 +1,51 @@
+import type { DashboardData } from "./api";
+
+export const mockData: DashboardData = {
+  severityCounts: {
+    critical: 23,
+    high: 67,
+    medium: 145,
+    low: 89,
+    total: 324,
+    avg_cvss: 7.2,
+  },
+  vulnerabilities: [
+    { id: "1", project_name: "payments-api", severity: "Critical", score: 9.8, cve: "CVE-2024-21626", package_name: "runc", package_version: "1.1.4", published_date: "2024-01-31", description: "Container breakout via internal file descriptor leak", jira_ticket: "SEC-1042", jira_url: "https://jira.example.com/browse/SEC-1042" },
+    { id: "2", project_name: "auth-service", severity: "Critical", score: 9.6, cve: "CVE-2024-3094", package_name: "xz-utils", package_version: "5.6.0", published_date: "2024-03-29", description: "XZ Utils backdoor allowing unauthorized SSH access" },
+    { id: "3", project_name: "web-frontend", severity: "High", score: 8.1, cve: "CVE-2024-29041", package_name: "express", package_version: "4.18.2", published_date: "2024-03-25", description: "Open redirect in express via URL parsing" },
+    { id: "4", project_name: "payments-api", severity: "High", score: 7.5, cve: "CVE-2024-28849", package_name: "follow-redirects", package_version: "1.15.4", published_date: "2024-03-14", description: "Proxy-Authorization header leak on cross-origin redirect", jira_ticket: "SEC-1108", jira_url: "https://jira.example.com/browse/SEC-1108" },
+    { id: "5", project_name: "data-pipeline", severity: "Critical", score: 9.1, cve: "CVE-2024-27304", package_name: "pgx", package_version: "5.5.3", published_date: "2024-03-06", description: "SQL injection via protocol message size overflow" },
+    { id: "6", project_name: "auth-service", severity: "High", score: 7.8, cve: "CVE-2024-22365", package_name: "pam", package_version: "1.5.2", published_date: "2024-02-06", description: "PAM authentication bypass via timing attack" },
+    { id: "7", project_name: "web-frontend", severity: "High", score: 7.3, cve: "CVE-2024-4068", package_name: "braces", package_version: "3.0.2", published_date: "2024-05-14", description: "Uncontrolled resource consumption in braces" },
+    { id: "8", project_name: "mobile-bff", severity: "Critical", score: 9.4, cve: "CVE-2024-4367", package_name: "pdfjs-dist", package_version: "4.0.379", published_date: "2024-05-20", description: "Arbitrary JavaScript execution in PDF.js" },
+    { id: "9", project_name: "data-pipeline", severity: "High", score: 8.6, cve: "CVE-2024-34351", package_name: "next", package_version: "14.1.0", published_date: "2024-05-09", description: "Server-side request forgery in Server Actions" },
+    { id: "10", project_name: "mobile-bff", severity: "High", score: 7.1, cve: "CVE-2024-37168", package_name: "@grpc/grpc-js", package_version: "1.10.6", published_date: "2024-06-10", description: "Memory allocation with excessive size via received message" },
+    { id: "11", project_name: "payments-api", severity: "Medium", score: 5.3, cve: "CVE-2024-39338", package_name: "axios", package_version: "1.6.7", published_date: "2024-08-09", description: "Server-Side Request Forgery via absolute URL manipulation" },
+    { id: "12", project_name: "infra-tools", severity: "High", score: 8.2, cve: "CVE-2024-41110", package_name: "docker", package_version: "25.0.3", published_date: "2024-07-24", description: "AuthZ plugin bypass using specially crafted API request" },
+  ],
+  projectSummaries: [
+    { project_name: "payments-api", critical: 6, high: 14, medium: 32, low: 18, total: 70 },
+    { project_name: "auth-service", critical: 8, high: 12, medium: 28, low: 15, total: 63 },
+    { project_name: "web-frontend", critical: 3, high: 18, medium: 35, low: 22, total: 78 },
+    { project_name: "data-pipeline", critical: 4, high: 11, medium: 25, low: 17, total: 57 },
+    { project_name: "mobile-bff", critical: 2, high: 12, medium: 25, low: 17, total: 56 },
+  ],
+  applicationSummaries: [],
+  trend: [
+    { week: "W1", total: 280, critical: 18, high: 55, delta_total: 0 },
+    { week: "W2", total: 295, critical: 20, high: 58, delta_total: 15 },
+    { week: "W3", total: 288, critical: 19, high: 60, delta_total: -7 },
+    { week: "W4", total: 310, critical: 22, high: 63, delta_total: 22 },
+    { week: "W5", total: 305, critical: 21, high: 62, delta_total: -5 },
+    { week: "W6", total: 318, critical: 23, high: 65, delta_total: 13 },
+    { week: "W7", total: 324, critical: 23, high: 67, delta_total: 6 },
+  ],
+  monthlyTrend: [
+    { month: "Jan", total: 210, critical: 12, high: 42, delta_total: 0 },
+    { month: "Feb", total: 245, critical: 15, high: 48, delta_total: 35 },
+    { month: "Mar", total: 278, critical: 19, high: 55, delta_total: 33 },
+    { month: "Apr", total: 295, critical: 20, high: 60, delta_total: 17 },
+    { month: "May", total: 310, critical: 22, high: 64, delta_total: 15 },
+    { month: "Jun", total: 324, critical: 23, high: 67, delta_total: 14 },
+  ],
+};
